@@ -1,0 +1,229 @@
+.subpage-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+.subpage-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 40px);
+}
+
+.subpage-header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.subpage-header-inner {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #000000;
+  transition: opacity 0.2s ease;
+}
+
+.back-link:hover {
+  opacity: 0.6;
+}
+
+.subpage-brand {
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: #555555;
+}
+
+.subpage-main {
+  flex: 1;
+  padding: clamp(32px, 5vw, 64px) 0 clamp(64px, 8vw, 96px);
+}
+
+.subpage-top {
+  margin-bottom: clamp(24px, 4vw, 36px);
+}
+
+.subpage-heading {
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  font-size: clamp(24px, 3vw, 32px);
+  color: #000000;
+  margin-bottom: 6px;
+}
+
+.subpage-category {
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #333333;
+}
+
+.subpage-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(28px, 4vw, 44px);
+}
+
+.subpage-info {
+  max-width: 760px;
+}
+
+.subpage-title {
+  font-size: clamp(16px, 2vw, 18px);
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 10px;
+  word-break: keep-all;
+}
+
+.subpage-desc {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #25282b;
+  word-break: keep-all;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.5vw, 24px);
+  align-items: start;
+}
+
+.media-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.media-card {
+  background-color: #f5f5f5;
+  border-radius: 4px;
+  overflow: hidden;
+  padding: 12px;
+}
+
+.media-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 2px;
+}
+
+.video-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+}
+
+.video-stage {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #25282b 0%, #141517 100%);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.video-stage-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.14);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  padding-left: 3px;
+}
+
+.video-stage-note {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.video-aside-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 12px;
+}
+
+.video-aside-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.motion-slot {
+  aspect-ratio: 1 / 1;
+  background-color: #efefef;
+  border: 1px dashed #bdbdbd;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #666666;
+}
+
+.subpage-footer {
+  margin-top: auto;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 24px 0;
+}
+
+.subpage-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+@media (max-width: 1023px) {
+  .media-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .video-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .media-grid,
+  .media-grid--two {
+    grid-template-columns: 1fr;
+  }
+
+  .subpage-footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

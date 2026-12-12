@@ -1,0 +1,74 @@
+.wireframe-screen {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 725px;
+  position: relative;
+}
+
+.wireframe-screen .text-wrapper-24 {
+  position: absolute;
+  top: 72px;
+  left: 430px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.wireframe-screen .text-wrapper-25 {
+  position: absolute;
+  top: 123px;
+  left: 433px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.wireframe-screen .share-icon-square-2 {
+  position: absolute;
+  top: 158px;
+  left: 1616px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--system-backgroundlightprimary);
+  border-radius: 1px;
+  box-shadow: 0px 0px 6px #0000000d;
+}
+
+.wireframe-screen .UCC {
+  position: absolute;
+  top: 571px;
+  left: 434px;
+  width: 229px;
+  height: 14px;
+}
+
+.wireframe-screen .text-wrapper-26 {
+  position: absolute;
+  top: 520px;
+  left: 433px;
+  font-family: "Noto Sans", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 22.5px;
+  white-space: nowrap;
+}
+
+.wireframe-screen .ucc-2 {
+  position: absolute;
+  top: 199px;
+  left: 433px;
+  width: 517px;
+  height: 291px;
+  aspect-ratio: 1.77;
+}

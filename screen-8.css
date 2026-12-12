@@ -1,0 +1,125 @@
+.screen-8 {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 725px;
+  position: relative;
+}
+
+.screen-8 .text-wrapper-45 {
+  position: absolute;
+  top: 72px;
+  left: 430px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-8 .text-wrapper-46 {
+  position: absolute;
+  top: 123px;
+  left: 433px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-8 .share-icon-square-9 {
+  position: absolute;
+  top: 158px;
+  left: 1616px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--system-backgroundlightprimary);
+  border-radius: 1px;
+  box-shadow: 0px 0px 6px #0000000d;
+}
+
+.screen-8 .image-15 {
+  position: absolute;
+  top: 639px;
+  left: 434px;
+  width: 502px;
+  height: 36px;
+}
+
+.screen-8 .text-wrapper-47 {
+  position: absolute;
+  top: 602px;
+  left: 433px;
+  font-family: "Noto Sans", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 22.5px;
+  white-space: nowrap;
+}
+
+.screen-8 .element-20 {
+  position: absolute;
+  top: 174px;
+  left: 430px;
+  width: 340px;
+  height: 189px;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+}
+
+.screen-8 .image-16 {
+  top: 381px;
+  left: 430px;
+  width: 338px;
+  position: absolute;
+  height: 190px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}
+
+.screen-8 .image-17 {
+  top: 381px;
+  left: 790px;
+  width: 338px;
+  position: absolute;
+  height: 190px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}
+
+.screen-8 .image-18 {
+  top: 381px;
+  left: 1148px;
+  width: 339px;
+  position: absolute;
+  height: 190px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}
+
+.screen-8 .image-19 {
+  top: 174px;
+  left: 790px;
+  width: 338px;
+  position: absolute;
+  height: 190px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}
+
+.screen-8 .image-20 {
+  top: 174px;
+  left: 1147px;
+  width: 338px;
+  position: absolute;
+  height: 190px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}

@@ -1,0 +1,104 @@
+.div-wrapper {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 725px;
+  position: relative;
+}
+
+.div-wrapper .text-wrapper-30 {
+  position: absolute;
+  top: 72px;
+  left: 430px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.div-wrapper .text-wrapper-31 {
+  position: absolute;
+  top: 123px;
+  left: 433px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.div-wrapper .share-icon-square-4 {
+  position: absolute;
+  top: 158px;
+  left: 1616px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--system-backgroundlightprimary);
+  border-radius: 1px;
+  box-shadow: 0px 0px 6px #0000000d;
+}
+
+.div-wrapper .vezivezi-vagina {
+  position: absolute;
+  top: 503px;
+  left: 433px;
+  width: 1053px;
+  height: 106px;
+}
+
+.div-wrapper .text-wrapper-32 {
+  position: absolute;
+  top: 466px;
+  left: 433px;
+  font-family: "Noto Sans", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 22.5px;
+  white-space: nowrap;
+}
+
+.div-wrapper .image-5 {
+  position: absolute;
+  top: 263px;
+  left: 879px;
+  width: 346px;
+  height: 165px;
+  aspect-ratio: 2.1;
+  object-fit: cover;
+}
+
+.div-wrapper .image-6 {
+  position: absolute;
+  top: 244px;
+  left: 1225px;
+  width: 334px;
+  height: 185px;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+}
+
+.div-wrapper .image-7 {
+  position: absolute;
+  top: 238px;
+  left: 433px;
+  width: 234px;
+  height: 184px;
+  aspect-ratio: 1.27;
+  object-fit: cover;
+}
+
+.div-wrapper .image-8 {
+  position: absolute;
+  top: 228px;
+  left: 700px;
+  width: 176px;
+  height: 217px;
+  aspect-ratio: 0.81;
+}

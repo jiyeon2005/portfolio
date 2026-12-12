@@ -1,0 +1,102 @@
+.screen-4 {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 725px;
+  position: relative;
+}
+
+.screen-4 .text-wrapper-33 {
+  position: absolute;
+  top: 72px;
+  left: 430px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-4 .text-wrapper-34 {
+  position: absolute;
+  top: 123px;
+  left: 433px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-4 .share-icon-square-5 {
+  position: absolute;
+  top: 158px;
+  left: 1616px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--system-backgroundlightprimary);
+  border-radius: 1px;
+  box-shadow: 0px 0px 6px #0000000d;
+}
+
+.screen-4 .image-9 {
+  position: absolute;
+  top: 571px;
+  left: 434px;
+  width: 510px;
+  height: 37px;
+}
+
+.screen-4 .text-wrapper-35 {
+  position: absolute;
+  top: 520px;
+  left: 433px;
+  font-family: "Noto Sans", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 22.5px;
+  white-space: nowrap;
+}
+
+.screen-4 .element-12 {
+  position: absolute;
+  top: 202px;
+  left: 430px;
+  width: 430px;
+  height: 286px;
+  aspect-ratio: 1.5;
+}
+
+.screen-4 .image-10 {
+  position: absolute;
+  top: 180px;
+  left: 1151px;
+  width: 43px;
+  height: 13px;
+}
+
+.screen-4 .element-13 {
+  position: absolute;
+  top: 399px;
+  left: 1153px;
+  width: 244px;
+  height: 137px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}
+
+.screen-4 .element-14 {
+  position: absolute;
+  top: 212px;
+  left: 1153px;
+  width: 247px;
+  height: 165px;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}

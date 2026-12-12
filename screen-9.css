@@ -1,0 +1,112 @@
+.screen-9 {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 725px;
+  position: relative;
+}
+
+.screen-9 .text-wrapper-48 {
+  position: absolute;
+  top: 72px;
+  left: 430px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-9 .text-wrapper-49 {
+  position: absolute;
+  top: 123px;
+  left: 433px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-9 .share-icon-square-10 {
+  position: absolute;
+  top: 158px;
+  left: 1616px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--system-backgroundlightprimary);
+  border-radius: 1px;
+  box-shadow: 0px 0px 6px #0000000d;
+}
+
+.screen-9 .element-21 {
+  position: absolute;
+  top: 544px;
+  left: 431px;
+  width: 415px;
+  height: 37px;
+}
+
+.screen-9 .text-wrapper-50 {
+  position: absolute;
+  top: 498px;
+  left: 430px;
+  font-family: "Noto Sans", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 22.5px;
+  white-space: nowrap;
+}
+
+.screen-9 .image-21 {
+  top: 178px;
+  left: 880px;
+  width: 438px;
+  height: 427px;
+  aspect-ratio: 1.03;
+  position: absolute;
+  object-fit: cover;
+}
+
+.screen-9 .element-22 {
+  position: absolute;
+  top: 128px;
+  left: 1350px;
+  width: 160px;
+  height: 162px;
+  aspect-ratio: 0.99;
+}
+
+.screen-9 .element-23 {
+  top: 479px;
+  width: 161px;
+  position: absolute;
+  left: 1349px;
+  height: 162px;
+  aspect-ratio: 0.99;
+}
+
+.screen-9 .image-22 {
+  top: 211px;
+  left: 430px;
+  width: 337px;
+  height: 258px;
+  aspect-ratio: 1.31;
+  position: absolute;
+  object-fit: cover;
+}
+
+.screen-9 .element-24 {
+  top: 307px;
+  width: 160px;
+  position: absolute;
+  left: 1349px;
+  height: 162px;
+  aspect-ratio: 0.99;
+}

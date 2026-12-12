@@ -1,0 +1,125 @@
+.screen-7 {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 725px;
+  position: relative;
+}
+
+.screen-7 .text-wrapper-42 {
+  position: absolute;
+  top: 72px;
+  left: 430px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-7 .text-wrapper-43 {
+  position: absolute;
+  top: 123px;
+  left: 433px;
+  width: 505px;
+  font-family: "Montserrat", Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.screen-7 .share-icon-square-8 {
+  position: absolute;
+  top: 158px;
+  left: 1616px;
+  width: 40px;
+  height: 40px;
+  background-color: var(--system-backgroundlightprimary);
+  border-radius: 1px;
+  box-shadow: 0px 0px 6px #0000000d;
+}
+
+.screen-7 .img-5 {
+  position: absolute;
+  top: 677px;
+  left: 434px;
+  width: 506px;
+  height: 14px;
+}
+
+.screen-7 .text-wrapper-44 {
+  position: absolute;
+  top: 626px;
+  left: 433px;
+  font-family: "Noto Sans", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 22.5px;
+  white-space: nowrap;
+}
+
+.screen-7 .element-18 {
+  position: absolute;
+  top: 414px;
+  left: 523px;
+  width: 179px;
+  height: 179px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.screen-7 .element-19 {
+  position: absolute;
+  top: 207px;
+  left: 523px;
+  width: 174px;
+  height: 174px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.screen-7 .kakaotalk-photo {
+  position: absolute;
+  top: 397px;
+  left: 433px;
+  width: 85px;
+  height: 88px;
+  aspect-ratio: 0.97;
+  object-fit: cover;
+}
+
+.screen-7 .kakaotalk-photo-2 {
+  position: absolute;
+  top: 197px;
+  left: 430px;
+  width: 93px;
+  height: 84px;
+  aspect-ratio: 1.11;
+  object-fit: cover;
+}
+
+.screen-7 .element-page-3 {
+  position: absolute;
+  top: 212px;
+  left: 1150px;
+  width: 340px;
+  height: 367px;
+  aspect-ratio: 0.93;
+  object-fit: cover;
+}
+
+.screen-7 .element-page-4 {
+  position: absolute;
+  top: 218px;
+  left: 790px;
+  width: 337px;
+  height: 364px;
+  aspect-ratio: 0.93;
+  object-fit: cover;
+}

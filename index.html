@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jiyeon Sohn | Portfolio</title>
+  <link rel="stylesheet" href="globals.css" />
+  <link rel="stylesheet" href="styleguide.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper" id="home" data-model-id="70:1433">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-logo">Jiyeon Sohn</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#works">Works</a>
+          <a href="#contacts">Contacts</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section about-section" id="about">
+        <div class="container">
+          <h1 class="section-title reveal-item">About me</h1>
+          <div class="about-grid reveal-item">
+            <div class="about-photo-wrap">
+              <img
+                class="about-photo"
+                src="---------1.png"
+                alt="손지연 프로필 사진"
+              />
+            </div>
+            <div class="about-copy">
+              <p class="about-ko">
+                안녕하세요. 한경국립대학교 시각미디어디자인과 3학년 손지연입니다.<br />
+                저는 일상의 이야기와 브랜드의 본질을 연결하여, 오래 기억되는 시각 경험을 디자인합니다.<br />
+                익숙한 일상 속에서 새로운 가능성을 발견하고, 작은 관찰과 고민을 의미 있는 시각적 언어로 풀어내는 과정에 관심이 있습니다. 단순히 아름다운 디자인을 넘어 사람들의 공감을 이끌어내고, 브랜드가 전하고자 하는 가치를 효과적으로 전달하는 디자인을 추구합니다.<br />
+                다양한 시도와 경험을 통해 저만의 시각을 확장하며, 사람과 브랜드를 연결하는 디자이너로 성장하고자 합니다.
+              </p>
+              <p class="about-en">
+                Hello. I am Jiyeon Sohn, a junior student in the Department of Visual Media Design at Hankyong National University.<br />
+                I connect everyday stories with the essence of a brand to design visual experiences that are remembered over time.<br />
+                I am interested in discovering new possibilities within the familiar everyday life and transforming small observations and reflections into meaningful visual language. We pursue designs that go beyond mere beauty to resonate with people and effectively convey the values our brands want to communicate.<br />
+                Through diverse attempts and experiences, I aim to expand my unique perspective and grow into a designer who connects people and brands.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section works-section" id="works">
+        <div class="container">
+          <h2 class="section-title reveal-item">Works</h2>
+
+          <!-- Posters (Interactive click-to-reveal description) -->
+          <div class="work-category">
+            <div class="category-header">
+              <h3 class="category-title">Posters</h3>
+              <p class="category-hint">포스터를 클릭하면 작품 설명을 볼 수 있습니다.</p>
+            </div>
+
+            <div class="poster-grid">
+              <article class="poster-card reveal-item" data-poster-card>
+                <div class="poster-frame">
+                  <button
+                    type="button"
+                    class="poster-trigger"
+                    aria-expanded="false"
+                    aria-controls="poster-desc-1"
+                  >
+                    <img
+                      class="poster-img"
+                      src="---------1-100-1@2x.png"
+                      alt="Ideological war between the U.S. and Iran 포스터"
+                    />
+                    <span class="poster-badge">설명 보기</span>
+                  </button>
+                  <div class="poster-overlay" id="poster-desc-1" hidden>
+                    <div class="poster-overlay-body">
+                      <span class="poster-series">‘전쟁에 대하여’ 연작 포스터 중 첫번째</span>
+                      <h4 class="poster-overlay-title">Ideological war between the U.S. and Iran</h4>
+                      <p class="poster-overlay-desc">
+                        2026년 미국과 이란의 군사적 충돌을 소재로, 전쟁이 정치·경제·이념 전반에 영향을 미치는 복합적인 사회 현상임을 시각화한 포스터이다. 흐릿하게 배치된 양국의 국기와 왜곡된 타이포그래피, 극명한 흑백 대비를 통해 국제 정세의 긴장감과 이념적 대립을 표현하였다. 이를 통해 전쟁이 특정 국가만의 문제가 아닌, 우리의 일상과도 밀접하게 연결된 사회적 문제임을 전달하고자 하였다.
+                      </p>
+                      <div class="poster-overlay-actions">
+                        <button type="button" class="poster-zoom-btn" data-zoom-poster>크게 보기</button>
+                        <button type="button" class="poster-close-btn" data-close-overlay>닫기</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="poster-caption">Ideological war between the U.S. and Iran</p>
+              </article>
+
+              <article class="poster-card reveal-item" data-poster-card>
+                <div class="poster-frame">
+                  <button
+                    type="button"
+                    class="poster-trigger"
+                    aria-expanded="false"
+                    aria-controls="poster-desc-2"
+                  >
+                    <img
+                      class="poster-img"
+                      src="---------9-----1@2x.png"
+                      alt="국내 유가 폭등 직격탄 포스터"
+                    />
+                    <span class="poster-badge">설명 보기</span>
+                  </button>
+                  <div class="poster-overlay" id="poster-desc-2" hidden>
+                    <div class="poster-overlay-body">
+                      <span class="poster-series">‘전쟁에 대하여’ 연작 포스터 중 두번째</span>
+                      <h4 class="poster-overlay-title">국내 유가 폭등 직격탄</h4>
+                      <p class="poster-overlay-desc">
+                        미·이란 전쟁으로 인한 호르무즈 해협 봉쇄가 국내 경제와 국민 생활에 미치는 영향을 시각화한 포스터이다. 주유소 가격 안내판과 형광 빨간색의 가격 표시, 강렬한 타이포그래피를 통해 유가 상승에 대한 위기감과 경각심을 표현하였다. 국제 분쟁의 여파가 주유비와 물가 상승 등 우리의 일상으로 이어질 수 있음을 직관적으로 전달하고자 하였다.
+                      </p>
+                      <div class="poster-overlay-actions">
+                        <button type="button" class="poster-zoom-btn" data-zoom-poster>크게 보기</button>
+                        <button type="button" class="poster-close-btn" data-close-overlay>닫기</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="poster-caption">국내 유가 폭등 직격탄</p>
+              </article>
+
+              <article class="poster-card reveal-item" data-poster-card>
+                <div class="poster-frame">
+                  <button
+                    type="button"
+                    class="poster-trigger"
+                    aria-expanded="false"
+                    aria-controls="poster-desc-3"
+                  >
+                    <img
+                      class="poster-img"
+                      src="---------14--------------page-0001-1@2x.png"
+                      alt="한국전쟁을 기억하며 평화를 염원하다 포스터"
+                    />
+                    <span class="poster-badge">설명 보기</span>
+                  </button>
+                  <div class="poster-overlay" id="poster-desc-3" hidden>
+                    <div class="poster-overlay-body">
+                      <span class="poster-series">‘전쟁에 대하여’ 연작 포스터 중 세번째</span>
+                      <h4 class="poster-overlay-title">한국전쟁을 기억하며 평화를 염원하다</h4>
+                      <p class="poster-overlay-desc">
+                        6·25전쟁이 남긴 분단의 상처를 기억하고 한반도의 평화를 염원하는 포스터이다. 흑백의 색채와 전쟁 당시 어린 남매의 모습, 붉게 강조된 분단선을 통해 전쟁의 비극과 희생을 시각적으로 표현하였다. 과거의 아픔을 증오가 아닌 평화의 마음으로 기억하며, 오늘날 우리가 누리는 평화의 소중함을 전달하고자 하였다.
+                      </p>
+                      <div class="poster-overlay-actions">
+                        <button type="button" class="poster-zoom-btn" data-zoom-poster>크게 보기</button>
+                        <button type="button" class="poster-close-btn" data-close-overlay>닫기</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="poster-caption">한국전쟁을 기억하며 평화를 염원하다</p>
+              </article>
+
+              <article class="poster-card reveal-item" data-poster-card>
+                <div class="poster-frame">
+                  <button
+                    type="button"
+                    class="poster-trigger"
+                    aria-expanded="false"
+                    aria-controls="poster-desc-4"
+                  >
+                    <img
+                      class="poster-img"
+                      src="-------2@2x.png"
+                      alt="My love, My life 포스터"
+                    />
+                    <span class="poster-badge">설명 보기</span>
+                  </button>
+                  <div class="poster-overlay" id="poster-desc-4" hidden>
+                    <div class="poster-overlay-body">
+                      <span class="poster-series">타이포그래피 · 그래픽 포스터</span>
+                      <h4 class="poster-overlay-title">My love, My life</h4>
+                      <p class="poster-overlay-desc">
+                        자신의 가치관인 ‘사랑’을 기하학적 조형 요소로 시각화한 포스터이다. 크고 작은 원이 만나 그라데이션을 통해 서로에게 스며드는 모습을 표현하고, 궤도를 활용하여 사랑의 무한한 크기와 확장성을 상징하였다. 영화 《맘마미아! 2》에서 인상 깊었던 모녀간의 사랑과 ABBA의 곡 「My Love, My Life」에서 영감을 받아, 서로의 존재에 스며들며 깊어지는 사랑의 의미를 전달하고자 하였다.
+                      </p>
+                      <div class="poster-overlay-actions">
+                        <button type="button" class="poster-zoom-btn" data-zoom-poster>크게 보기</button>
+                        <button type="button" class="poster-close-btn" data-close-overlay>닫기</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="poster-caption">My love, My life</p>
+              </article>
+
+              <article class="poster-card reveal-item" data-poster-card>
+                <div class="poster-frame">
+                  <button
+                    type="button"
+                    class="poster-trigger"
+                    aria-expanded="false"
+                    aria-controls="poster-desc-5"
+                  >
+                    <img
+                      class="poster-img"
+                      src="-----------2025-02-18-------4-12-26-1@2x.png"
+                      alt="우리나라 철새 이해하기 포스터"
+                    />
+                    <span class="poster-badge">설명 보기</span>
+                  </button>
+                  <div class="poster-overlay" id="poster-desc-5" hidden>
+                    <div class="poster-overlay-body">
+                      <span class="poster-series">인포그래픽 포스터</span>
+                      <h4 class="poster-overlay-title">우리나라 철새 이해하기</h4>
+                      <p class="poster-overlay-desc">
+                        한국의 철새에 관한 인포그래픽 포스터. 철새의 정의와 분류, 종류와 한국 겨울 철새 대표 3마리와 전국 주요 철새 도래지를 나타냈다.
+                      </p>
+                      <div class="poster-overlay-actions">
+                        <button type="button" class="poster-zoom-btn" data-zoom-poster>크게 보기</button>
+                        <button type="button" class="poster-close-btn" data-close-overlay>닫기</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="poster-caption">우리나라 철새 이해하기</p>
+              </article>
+
+              <article class="poster-card reveal-item" data-poster-card>
+                <div class="poster-frame">
+                  <button
+                    type="button"
+                    class="poster-trigger"
+                    aria-expanded="false"
+                    aria-controls="poster-desc-6"
+                  >
+                    <img
+                      class="poster-img"
+                      src="-------1-1@2x.png"
+                      alt="경기청년 사다리 이제 올라갈 일만 남았다! 포스터"
+                    />
+                    <span class="poster-badge">설명 보기</span>
+                  </button>
+                  <div class="poster-overlay" id="poster-desc-6" hidden>
+                    <div class="poster-overlay-body">
+                      <span class="poster-series">광고 포스터</span>
+                      <h4 class="poster-overlay-title">경기청년 사다리 이제 올라갈 일만 남았다!</h4>
+                      <p class="poster-overlay-desc">
+                        경기청년 사다리에 관한 광고포스터.
+                      </p>
+                      <div class="poster-overlay-actions">
+                        <button type="button" class="poster-zoom-btn" data-zoom-poster>크게 보기</button>
+                        <button type="button" class="poster-close-btn" data-close-overlay>닫기</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="poster-caption">경기청년 사다리 이제 올라갈 일만 남았다!</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Video Production -->
+          <div class="work-category">
+            <h3 class="category-title">Video Production</h3>
+            <div class="work-grid">
+              <a class="work-card reveal-item" href="screen-5.html">
+                <div class="work-thumb work-thumb--video">
+                  <img
+                    src="image-23@2x.png"
+                    alt="히어로 강림 - 한글의 창시자 세종대왕 스토리보드"
+                  />
+                  <span class="play-pill" aria-hidden="true">▶</span>
+                </div>
+                <p class="work-caption">히어로 강림 - 한글의 창시자 세종대왕 (한글날)</p>
+              </a>
+
+              <a class="work-card reveal-item" href="wireframe-screen.html">
+                <div class="work-thumb work-thumb--video work-thumb--placeholder">
+                  <div class="video-placeholder-inner">
+                    <span class="play-pill play-pill--static" aria-hidden="true">▶</span>
+                    <span class="video-placeholder-label">리베르 (나의 인도자, 책)</span>
+                  </div>
+                </div>
+                <p class="work-caption">리베르(나의 인도자,책)</p>
+              </a>
+
+              <a class="work-card reveal-item" href="screen-4.html">
+                <div class="work-thumb work-thumb--video">
+                  <img
+                    src="11-1@2x.png"
+                    alt="모히또 먹고 갈래? 장면 컷"
+                  />
+                  <span class="play-pill" aria-hidden="true">▶</span>
+                </div>
+                <p class="work-caption">모히또 먹고 갈래?</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Typography -->
+          <div class="work-category">
+            <h3 class="category-title">Typography</h3>
+            <div class="work-grid">
+              <a class="work-card reveal-item" href="screen-7.html">
+                <div class="work-thumb work-thumb--spread">
+                  <img
+                    src="2024-----------------page-0001-1@2x.png"
+                    alt="한글자 레터링 표지 1"
+                  />
+                  <img
+                    src="2024-----------------page-0002-1@2x.png"
+                    alt="한글자 레터링 표지 2"
+                  />
+                </div>
+                <p class="work-caption">한글자 레터링</p>
+              </a>
+
+              <a class="work-card reveal-item" href="screen-6.html">
+                <div class="work-thumb">
+                  <img
+                    class="thumb-contain"
+                    src="cover1-1@2x.png"
+                    alt="가비아 고스란체"
+                  />
+                </div>
+                <p class="work-caption">가비아 고스란체에 대한 디자인</p>
+              </a>
+
+              <a class="work-card reveal-item" href="screen-9.html">
+                <div class="work-thumb">
+                  <img
+                    class="thumb-contain"
+                    src="image-21@2x.png"
+                    alt="9글자 표현 이미지"
+                  />
+                </div>
+                <p class="work-caption">9글자 표현 이미지</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Branding -->
+          <div class="work-category">
+            <h3 class="category-title">Branding</h3>
+            <div class="work-grid">
+              <a class="work-card reveal-item" href="screen-8.html">
+                <div class="work-thumb">
+                  <img
+                    src="--------1@2x.png"
+                    alt="농하우 브랜딩"
+                  />
+                </div>
+                <p class="work-caption">농하우</p>
+              </a>
+
+              <a class="work-card reveal-item" href="div-wrapper.html">
+                <div class="work-thumb">
+                  <img
+                    class="thumb-contain"
+                    src="image-22-1@2x.png"
+                    alt="배지배지 여성 질 건강 패키지"
+                  />
+                </div>
+                <p class="work-caption">배지배지 여성 질 건강 패키지</p>
+              </a>
+
+              <a class="work-card reveal-item" href="wireframe-wrapper.html">
+                <div class="work-thumb">
+                  <img
+                    class="thumb-contain"
+                    src="a1--------2@2x.png"
+                    alt="오뚜기 우노(UNO) 피자 리디자인"
+                  />
+                </div>
+                <p class="work-caption">오뚜기 우노(UNO) 피자 리디자인</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contacts-section" id="contacts">
+        <div class="container">
+          <h2 class="section-title reveal-item">Contacts</h2>
+          <p class="contacts-subtitle">Projects</p>
+
+          <div class="contacts-grid reveal-item">
+            <form class="contact-form" id="contact-form">
+              <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" name="name" type="text" placeholder="Your name" required />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" placeholder="your@email.com" required />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="button-primary">Send</button>
+                <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+
+            <div class="contact-info">
+              <div class="contact-item">
+                <img
+                  class="contact-icon"
+                  src="ph-instagram-logo-fill.svg"
+                  alt="Instagram"
+                />
+                <div class="contact-accounts">
+                  <div class="account-block">
+                    <span class="account-label">personal account</span>
+                    <a
+                      class="account-link"
+                      href="https://www.instagram.com/jessicajiyeonsohn/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      @jessicajiyeonsohn
+                    </a>
+                  </div>
+                  <div class="account-block">
+                    <span class="account-label">design account</span>
+                    <a
+                      class="account-link"
+                      href="https://www.instagram.com/bigg.st_art/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      @bigg.st_art
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <img
+                  class="contact-icon contact-icon--mail"
+                  src="vector.svg"
+                  alt="Email"
+                />
+                <div class="contact-accounts">
+                  <a class="account-link" href="mailto:sohnjiyeon0218@gmail.com">
+                    sohnjiyeon0218@gmail.com
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="footer-brand">Jiyeon Sohn</span>
+        <span class="footer-copy">© 2026 Jiyeon Sohn portfolio. All rights reserved.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Lightbox modal for full-size poster preview -->
+  <div class="poster-modal" id="poster-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="poster-modal-backdrop" data-close-modal></div>
+    <div class="poster-modal-dialog">
+      <button type="button" class="poster-modal-close" aria-label="창 닫기" data-close-modal>&times;</button>
+      <div class="poster-modal-content">
+        <div class="poster-modal-media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="poster-modal-info">
+          <span class="poster-series" id="modal-series"></span>
+          <h3 class="poster-modal-title" id="modal-title"></h3>
+          <p class="poster-modal-desc" id="modal-desc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile navigation toggle
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.getElementById("site-nav");
+      if (navToggle && siteNav) {
+        navToggle.addEventListener("click", () => {
+          const isOpen = siteNav.classList.toggle("is-open");
+          navToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+        siteNav.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            siteNav.classList.remove("is-open");
+            navToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // Poster click-to-reveal description
+      const posterCards = document.querySelectorAll("[data-poster-card]");
+
+      function setCardOpen(card, open) {
+        const trigger = card.querySelector(".poster-trigger");
+        const overlay = card.querySelector(".poster-overlay");
+        if (!trigger || !overlay) return;
+        card.classList.toggle("is-open", open);
+        trigger.setAttribute("aria-expanded", String(open));
+        overlay.hidden = !open;
+      }
+
+      posterCards.forEach((card) => {
+        const trigger = card.querySelector(".poster-trigger");
+        const overlay = card.querySelector(".poster-overlay");
+        const closeBtn = card.querySelector("[data-close-overlay]");
+        const zoomBtn = card.querySelector("[data-zoom-poster]");
+
+        if (trigger) {
+          trigger.addEventListener("click", () => {
+            const isOpen = card.classList.contains("is-open");
+            setCardOpen(card, !isOpen);
+          });
+        }
+
+        if (closeBtn) {
+          closeBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            setCardOpen(card, false);
+            if (trigger) trigger.focus();
+          });
+        }
+
+        if (overlay) {
+          overlay.addEventListener("click", (e) => {
+            if (e.target.closest("[data-zoom-poster]")) return;
+            setCardOpen(card, false);
+          });
+        }
+
+        if (zoomBtn) {
+          zoomBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            openPosterModal(card);
+          });
+        }
+      });
+
+      // Lightbox modal
+      const modal = document.getElementById("poster-modal");
+      const modalImg = document.getElementById("modal-img");
+      const modalSeries = document.getElementById("modal-series");
+      const modalTitle = document.getElementById("modal-title");
+      const modalDesc = document.getElementById("modal-desc");
+
+      function openPosterModal(card) {
+        if (!modal) return;
+        const img = card.querySelector(".poster-img");
+        const series = card.querySelector(".poster-series");
+        const title = card.querySelector(".poster-overlay-title");
+        const desc = card.querySelector(".poster-overlay-desc");
+
+        modalImg.src = img ? img.src : "";
+        modalImg.alt = img ? img.alt : "";
+        modalSeries.textContent = series ? series.textContent.trim() : "";
+        modalTitle.textContent = title ? title.textContent.trim() : "";
+        modalDesc.textContent = desc ? desc.textContent.trim() : "";
+
+        modal.hidden = false;
+        document.body.style.overflow = "hidden";
+      }
+
+      function closePosterModal() {
+        if (!modal || modal.hidden) return;
+        modal.hidden = true;
+        document.body.style.overflow = "";
+      }
+
+      if (modal) {
+        modal.querySelectorAll("[data-close-modal]").forEach((el) => {
+          el.addEventListener("click", closePosterModal);
+        });
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closePosterModal();
+          posterCards.forEach((card) => setCardOpen(card, false));
+        }
+      });
+
+      // Contact form handler
+      const contactForm = document.getElementById("contact-form");
+      const formStatus = document.getElementById("form-status");
+      if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const name = document.getElementById("contact-name").value.trim();
+          const email = document.getElementById("contact-email").value.trim();
+          const message = document.getElementById("contact-message").value.trim();
+          const subject = encodeURIComponent(`[Portfolio Contact] ${name}`);
+          const body = encodeURIComponent(`From: ${name} (${email})\n\n${message}`);
+          window.location.href = `mailto:sohnjiyeon0218@gmail.com?subject=${subject}&body=${body}`;
+          if (formStatus) {
+            formStatus.textContent = "메일 앱을 열어 메시지를 전송할 수 있습니다.";
+          }
+        });
+      }
+    })();
+  </script>
+  <script src="reveal.js"></script>
+</body>
+</html>
